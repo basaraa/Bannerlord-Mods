@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="TOR No Friendly Fire - Explosives" />
+  <Id value="TOR_NoFriendlyFire_Explosives" />
+  <Version value="v1.0.0" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <DependedModules>
+    <DependedModule Id="Native" DependentVersion="v1.3.15" />
+    <DependedModule Id="SandBoxCore" DependentVersion="v1.3.15" />
+    <DependedModule Id="Sandbox" DependentVersion="v1.3.15" />
+    <DependedModule Id="StoryMode" DependentVersion="v1.3.15" />
+    <DependedModule Id="TOR_Core" DependentVersion="v1.3.15" />
+  </DependedModules>
+  <SubModules>
+    <SubModule>
+      <Name value="TOR_NoFriendlyFire_Explosives" />
+      <DLLName value="TOR_NoFriendlyFire_Explosives.dll" />
+      <SubModuleClassType value="TOR_NoFriendlyFire_Explosives.SubModule" />
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+  </SubModules>
+</Module>
